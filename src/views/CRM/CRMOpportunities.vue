@@ -287,47 +287,47 @@ const pipelineStages = ref([
 const opportunities = ref([
   {
     id: 1,
-    name: 'Dự án Website ABC',
-    company: 'Công ty ABC',
+    name: 'Nộp hồ sơ du học Nhật Bản',
+    company: 'Trung tâm Tư vấn Du học Sakura',
     stageId: 1,
-    value: 50000000,
-    probability: 30,
-    expectedCloseDate: '2024-02-15',
-    createdDate: new Date('2024-01-15'),
-    description: 'Dự án phát triển website thương mại điện tử'
+    value: 300000000,
+    probability: 40,
+    expectedCloseDate: '2024-05-20',
+    createdDate: new Date('2024-03-01'),
+    description: 'Học sinh muốn đăng ký học đại học tại Tokyo, Nhật Bản'
   },
   {
     id: 2,
-    name: 'Hệ thống ERP',
-    company: 'Công ty XYZ',
-    stageId: 1,
+    name: 'Du học Hàn Quốc kỳ Thu 2024',
+    company: 'Công ty Du học K-Study',
+    stageId: 2,
     value: 200000000,
-    probability: 25,
-    expectedCloseDate: '2024-03-01',
-    createdDate: new Date('2024-01-14'),
-    description: 'Triển khai hệ thống ERP cho doanh nghiệp'
+    probability: 55,
+    expectedCloseDate: '2024-07-10',
+    createdDate: new Date('2024-03-11'),
+    description: 'Xử lý hồ sơ du học trường Đại học Yonsei, Hàn Quốc'
   },
   {
     id: 3,
-    name: 'Mobile App',
-    company: 'Startup Tech',
-    stageId: 2,
-    value: 100000000,
-    probability: 50,
-    expectedCloseDate: '2024-02-28',
-    createdDate: new Date('2024-01-12'),
-    description: 'Phát triển ứng dụng mobile'
+    name: 'Xuất khẩu lao động Nhật Bản',
+    company: 'Công ty Xuất khẩu Lao động Mekong',
+    stageId: 3,
+    value: 150000000,
+    probability: 70,
+    expectedCloseDate: '2024-04-25',
+    createdDate: new Date('2024-02-20'),
+    description: 'Tuyển sinh ngành Điều dưỡng làm việc tại Nhật Bản'
   },
   {
     id: 4,
-    name: 'Cloud Migration',
-    company: 'Công ty DEF',
-    stageId: 3,
-    value: 500000000,
-    probability: 75,
-    expectedCloseDate: '2024-02-20',
-    createdDate: new Date('2024-01-10'),
-    description: 'Dịch chuyển hệ thống lên cloud'
+    name: 'Chương trình thực tập sinh Hàn Quốc',
+    company: 'Trung tâm Xuất khẩu Lao động Vina',
+    stageId: 2,
+    value: 120000000,
+    probability: 60,
+    expectedCloseDate: '2024-06-01',
+    createdDate: new Date('2024-03-05'),
+    description: 'Tuyển thực tập sinh kỹ thuật sang làm việc tại Hàn Quốc'
   }
 ])
 
